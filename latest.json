@@ -1,0 +1,9 @@
+﻿{
+    "version":  "2026.06.15-2",
+    "overlayUrl":  "client-overlay-2026.06.15-2.zip",
+    "sha256":  "ba9573d3221d95c5f8f1f0f6ebc31a1ad53ab5c41a1bc775bca3188a0222f3cb",
+    "notes":  [
+                  "BIBI POKE 클라이언트 오버레이 업데이트",
+                  "개인 options.txt는 기본적으로 수정하지 않음"
+              ]
+}
